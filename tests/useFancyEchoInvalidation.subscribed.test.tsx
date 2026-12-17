@@ -1,4 +1,4 @@
-import { render, act } from "@testing-library/react";
+import { render, act } from "./react-dom.tsx";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { QueryClient } from "@tanstack/react-query";
 import { FancyDataRoot } from "../src/FancyDataRoot";

@@ -1,4 +1,4 @@
-import { render, act } from "@testing-library/react";
+import { render, act } from "./react-dom.tsx";
 import { useRef, type ReactNode } from "react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { FancyDataRoot } from "../src/FancyDataRoot";

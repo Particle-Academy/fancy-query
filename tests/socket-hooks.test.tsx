@@ -1,4 +1,4 @@
-import { render, act } from "@testing-library/react";
+import { render, act } from "./react-dom.tsx";
 import { describe, expect, it } from "vitest";
 import { FancyDataRoot } from "../src/FancyDataRoot";
 import { useFancyEchoInvalidation } from "../src/useFancyEchoInvalidation";
